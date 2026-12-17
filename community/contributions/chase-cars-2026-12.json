@@ -1,0 +1,127 @@
+
+{
+"schema": "redlineid.identity-seed/1",
+"generatedAt": "2026-12-14T16:28:27.984Z",
+"count": 17,
+"identifications": [
+{
+"castingKey": "41b4e0f8",
+"productId": 1102373112,
+"catalogId": "15-dodge-charger-srt-gtd66",
+"name": "'15 Dodge Charger SRT",
+"toyNumber": "GTD66"
+},
+{
+"castingKey": "41b4e102",
+"productId": 1102373122,
+"catalogId": "69-copo-camaro-gtd68",
+"name": "'69 COPO Camaro",
+"toyNumber": "GTD68"
+},
+{
+"castingKey": "41abdfbc",
+"productId": 1101782972,
+"catalogId": "70-dodge-charger-r-t",
+"name": "'70 Dodge Charger R/T",
+"toyNumber": "FXB03"
+},
+{
+"castingKey": "41b14d0f",
+"productId": 1102138639,
+"catalogId": "70-dodge-charger-r-t-gjp07",
+"name": "'70 Dodge Charger R/T",
+"toyNumber": "GJP07"
+},
+{
+"castingKey": "41b14d05",
+"productId": 1102138629,
+"catalogId": "70-ford-escort-rs1600-gjp05",
+"name": "'70 Ford Escort RS1600",
+"toyNumber": "GJP05"
+},
+{
+"castingKey": "41b4e0fd",
+"productId": 1102373117,
+"catalogId": "arachnorod-gtd67",
+"name": "Arachnorod",
+"toyNumber": "GTD67"
+},
+{
+"castingKey": "41b14cf1",
+"productId": 1102138609,
+"catalogId": "aston-martin-one-77-gjp01",
+"name": "Aston Martin One-77",
+"toyNumber": "GJP01"
+},
+{
+"castingKey": "41b4e0df",
+"productId": 1102373087,
+"catalogId": "batman-arkham-knight-batmobile-gtd61",
+"name": "Batman: Arkham Knight Batmobile",
+"toyNumber": "GTD61"
+},
+{
+"castingKey": "41b14d0a",
+"productId": 1102138634,
+"catalogId": "bone-shaker-gjp06",
+"name": "Bone Shaker",
+"toyNumber": "GJP06"
+},
+{
+"castingKey": "41b4e0e4",
+"productId": 1102373092,
+"catalogId": "gt-hunter-gtd62",
+"name": "GT Hunter",
+"toyNumber": "GTD62"
+},
+{
+"castingKey": "41b14cec",
+"productId": 1102138604,
+"catalogId": "motosaurus-gjp00",
+"name": "Motosaurus",
+"toyNumber": "GJP00"
+},
+{
+"castingKey": "41b14d00",
+"productId": 1102138624,
+"catalogId": "night-shifter-gjp04",
+"name": "Night Shifter",
+"toyNumber": "GJP04"
+},
+{
+"castingKey": "41b4e0ee",
+"productId": 1102373102,
+"catalogId": "pagani-huayra-gtd64",
+"name": "Pagani Huayra",
+"toyNumber": "GTD64"
+},
+{
+"castingKey": "41b4e0f3",
+"productId": 1102373107,
+"catalogId": "porsche-taycan-turbo-s-gtd65",
+"name": "Porsche Taycan Turbo S",
+"toyNumber": "GTD65"
+},
+{
+"castingKey": "41b14cf6",
+"productId": 1102138614,
+"catalogId": "time-attaxi-gjp02",
+"name": "Time Attaxi",
+"toyNumber": "GJP02"
+},
+{
+"castingKey": "41b14cfb",
+"productId": 1102138619,
+"catalogId": "tv-series-batmobile-gjp03",
+"name": "TV Series Batmobile",
+"toyNumber": "GJP03"
+},
+{
+"castingKey": "41b4e0e9",
+"productId": 1102373097,
+"catalogId": "twin-mill-gtd63",
+"name": "Twin Mill",
+"toyNumber": "GTD63"
+}
+]
+}
